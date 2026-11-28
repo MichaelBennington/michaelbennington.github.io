@@ -11,23 +11,36 @@ layout: archive
 <div class="thrust">
   <div class="thrust-text">
     <p>
-      Hello and welcome! My name is Michael Bennington, and I am a current Mechanical Engineering PhD student in the <a href="https://engineering.cmu.edu/borg/index.html">Biohybrid and Organic Robotics Group</a> at Carnegie Mellon University. My current research focuses on the biomechanics and neural control of multifunctional feeding behaviors in the sea slug <i>Aplysia californica</i>. My work is supported in part by the NSF through a NeuroNex Network award. I have also supported my own research by receiving an NSF Graduate Research Fellowship and a Carnegie Mellon University Presidential Fellowship.
-    </p>    
+      Hello and welcome! My name is Michael Bennington, and I am a current postdoctoral research in the <a href="https://naughtonlab.org/">Biomechanical Systems Lab</a> at Virginia Tech. My current work focuses on the biomechanics and control of octopus arms, combining experimental and modeling approaches, with application to soft robotic design and control. 
 
-    <p>
+      <p>
       To learn about my broader research interests, check out my <a href="/research/">Research</a> page!
-    </p>
+      </p>
+
+      <p>
+      I will also be presenting at the upcoming Society of Integrative and Comparative Biology conference in Pittsburgh this January. If you'd like chat about these topics or other biomechanics and modeling things, find me in Pittsburgh, or reach out, and we can plan time to meet!
+      </p>
+
+    </p>    
 
   </div>
   
   <figure class="thrust-media">
-    <img src="/files/images/Aplysia.jpg" alt="An image of the sea slug, <i>Aplysia californica</i>">
+    <img src="/files/images/JimSlug.png" alt="An image of the sea slug, <i>Aplysia californica</i>">
     <figcaption class="thrust-caption">
-      An adult <i>Aplysia californica</i>, the sea hare, feeding on <i>Gracilaria</i> macroalgae.
+      An adult <i>Aplysia californica</i>, the sea hare.
     </figcaption>
   </figure>  
 
 </div>
+
+ * Monday, January 4, 2027, 11:45 AM: "Beyond cross-sectional area: Impacts of geometric scaling on bending biomechanical structures" (Best Student Presentation Talks)
+ * Wednesday, January 6, 2027, 9:00 AM: "Mechanical subclasses of muscular hydrostats can be classified by their mechanical contexts" (Complementary session 1 to S1: Comparative neuromechanics of animal sensing and movement) 
+
+
+## Academic Background
+
+I recently earned my Ph.D. in Mechanical Engineering PhD in the <a href="https://engineering.cmu.edu/borg/index.html">Biohybrid and Organic Robotics Group</a> at Carnegie Mellon University. My thesis research focuses on the biomechanics and neural control of multifunctional feeding behaviors in the sea slug <i>Aplysia californica</i>.  I also led and contributed to projects studying biomaterial mechanics, neural modeling, in roboto neuromechanical modeling, and population statistical modeling of mechanical properties. My work was supported in part by the NSF through a NeuroNex Network award. I also supported my own research by receiving an NSF Graduate Research Fellowship and a Carnegie Mellon University Presidential Fellowship.
 
 I graduated from the University of California, San Diego with a B.S. in Bioengineering. During my degree, I conducted research under the guidance of Dr. Daniela Valdez-Jasso. In the DVJ Lab, my work focused on the mechanical testing and constitutive model of the right ventricular myocardium and extracellular matrix in a rat model of pulmonary hypertension.
 
@@ -53,7 +66,7 @@ I graduated from the University of California, San Diego with a B.S. in Bioengin
 }
 
 .thrust-media img {
-  width: 350px;               /* adjust size as you like */
+  width: 500px;               /* adjust size as you like */
   height: auto;
   border-radius: 8px;
   object-fit: cover;

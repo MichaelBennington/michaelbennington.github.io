@@ -7,7 +7,7 @@ author_profile: true
 
 <hr class="thin-divider" />
 
-Email: <a href="mailto:mbenning@andrew.cmu.edu">mbenning@andrew.cmu.edu</a>
+Email: <a href="mailto:mbenning@vt.edu">mbenning@vt.edu</a>
 
 LinkedIn: <a href="https://www.linkedin.com/in/michaelbennington/">Michael Bennington</a> 
 
