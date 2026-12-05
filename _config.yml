@@ -39,7 +39,7 @@ highlighter: rouge
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Michael_formal.jpg"
+  avatar           : "BenningtonHeadshot.png"
   name             : "Michael J. Bennington"
   pronouns         : he/him # example: "she/her"  
   bio              : "Researcher in neuromechanics and soft materials modeling."
